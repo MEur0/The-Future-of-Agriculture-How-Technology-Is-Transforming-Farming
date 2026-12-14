@@ -21,4 +21,4 @@ The future of agriculture will not depend only on larger farms or more machinery
 
 The next agricultural revolution is already happening, and technology is helping build a more sustainable food system for future generations.
 
-#Agriculture #SmartFar45g #AgTech #Sustain55leAgriculture #AI #P1111
+#Agriculture #SmartFar45g #AgTech #Sustain55leAgricul66
