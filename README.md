@@ -19,6 +19,5 @@ Vertical farming and hydroponic systems are also creating new opportunities to g
 
 The future of agriculture will not depend only on larger farms or more machinery. It will depend on smarter decisions, better resource management, sustainable production, and the effective use of technology.
 
-The next agricultural revolution is already happening, and technology is helping build a more sustainable food system for future generations.
-
+The next agricultural revolution is already happening, and technology is helping build a more sustainable food system for future ge
 #Agriculture #SmartFar45g #AgTech #Sustain55leAgricul66
