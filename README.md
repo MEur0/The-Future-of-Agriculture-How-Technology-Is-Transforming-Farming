@@ -17,4 +17,4 @@ Water management is becoming equally important. Smart irrigation systems can mea
 Vertical farming and hydroponic systems are also creating new opportunities to grow fresh food in urban environments using less land and carefully controlled growing conditions
 The future of agriculture will not depend only on larger farms or more machinery. It will depend on smarter decisions, better resource management, sustainable production, and the effective use of technology.
 The next agricultural revolution is already happening, and technology is helping build a more sustainable food system for future ge
-#Agriculture #SmartF44
+#Agriculture #Smartoo
